@@ -1,0 +1,10 @@
+name: OhMyGitHub
+id: dev.oneo.nsgo.ohmygithub
+version: 0.1.0
+
+dev:
+  target: native
+
+build:
+  output: dist
+  targets: [all]

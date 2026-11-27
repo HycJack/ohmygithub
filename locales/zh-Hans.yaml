@@ -1,0 +1,470 @@
+appName:
+  message: OhMyGitHub
+  description: 应用的名称，各语言的软件包清单以此列出它。
+
+# 侧栏、页面与窗口。
+
+navWork: "工作"
+navCode: "代码"
+navPulse: "动态"
+navInbox: "收件箱"
+navPulls: "拉取请求"
+navIssues: "议题"
+navActions: "工作流"
+navRepos: "仓库"
+navStars: "星标"
+sidebarLabel: "侧栏"
+sidebarWidth: "侧栏宽度"
+tokenKind: "个人访问令牌"
+tokenEmpty: "未连接"
+switchAccount:
+  message: "切换到 @{login}"
+  description: 账户菜单中的一项。
+  placeholders:
+    login: { type: String }
+settingsButton: "打开设置"
+refreshButton: "刷新全部"
+refresh: "刷新"
+commandHint: "搜索或跳转到…"
+commandLabel: "搜索页面、仓库与命令"
+commandPlaceholder: "搜索或运行命令"
+commandPages: "页面"
+commandRepos: "仓库"
+commandStarred: "星标"
+commandActionsGroup: "操作"
+commandGitHub: "在浏览器中打开 GitHub"
+commandGo: "前往{name}"
+commandNothing: "没有匹配项"
+pinPrefix: "已固定"
+
+# 标题栏与工具栏上的计数和说明。
+
+noteUnread:
+  message: "{total} 条中 {unread} 条未读"
+  description: 收件箱行显示的说明，以及页名旁的标题栏说明。
+  placeholders:
+    unread: { type: int }
+    total: { type: int }
+notePullRequests:
+  message: "{count, plural, =0 {没有拉取请求} other {# 个拉取请求}}"
+  description: 页面列出了多少个拉取请求。
+  placeholders:
+    count: { type: int }
+noteIssues:
+  message: "{count, plural, =0 {没有议题} other {# 个议题}}"
+  description: 页面列出了多少个议题。
+  placeholders:
+    count: { type: int }
+noteRepos:
+  message: "{count, plural, =0 {没有仓库} other {# 个仓库}}"
+  description: 页面列出了多少个仓库。
+  placeholders:
+    count: { type: int }
+noteStars:
+  message: "{count, plural, =0 {还没有星标} other {# 个星标}}"
+  description: 星标页面列出了多少个仓库。
+  placeholders:
+    count: { type: int }
+noteFound:
+  message: "找到 {count} 个"
+  description: 搜索拉取请求或议题找到了多少行。
+  placeholders:
+    count: { type: int }
+noteFoundOnGitHub:
+  message: "在 GitHub 上找到 {count} 个"
+  description: 在 GitHub 上搜索仓库找到了多少个。
+  placeholders:
+    count: { type: int }
+noteRuns:
+  message: "{count, plural, =0 {没有运行} other {# 次运行}}"
+  description: 工作流页面列出了多少次运行。
+  placeholders:
+    count: { type: int }
+noteComments:
+  message: "{count, plural, =0 {没有评论} other {# 条评论}}"
+  description: 一个议题有多少条评论。
+  placeholders:
+    count: { type: int }
+noteChooseRepo: "选择一个仓库"
+noteApiRate:
+  message: "API {total} 次中余 {left} 次"
+  description: GitHub 的速率限制还剩多少，显示在侧栏底部。
+  placeholders:
+    left: { type: int }
+    total: { type: int }
+noteApiUnknown: "尚未查询"
+rateLimit: "速率限制"
+rateLimitDescription: "GitHub 最近一次应答所报告的内容。"
+
+# 时间与部件计数。
+
+agoJustNow: "刚刚"
+agoMinutes: "{count} 分钟前"
+agoHours: "{count} 小时前"
+agoDays: "{count} 天前"
+agoMonths: "{count} 个月前"
+agoYears: "{count} 年前"
+pushed:
+  message: "推送于 {when}"
+  description: 仓库最后一次接收推送的时间。
+  placeholders:
+    when: { type: String }
+opened: "创建于"
+lastChange: "最近变动"
+fileCount:
+  message: "{count, plural, =0 {没有文件} other {# 个文件}}"
+  description: 一个拉取请求改动了多少个文件。
+  placeholders:
+    count: { type: int }
+commitCount:
+  message: "{count, plural, =0 {没有提交} other {# 个提交}}"
+  description: 一个拉取请求包含多少个提交。
+  placeholders:
+    count: { type: int }
+commentCount:
+  message: "{count, plural, =0 {没有评论} other {# 条评论}}"
+  description: 一个拉取请求有多少条评论。
+  placeholders:
+    count: { type: int }
+
+# 文件、大小与行数。
+
+folder: "文件夹"
+submodule: "子模块"
+fileBinary: "二进制文件"
+fileBinaryNote: "GitHub 送来的是这个文件的字节而不是文本，因此无法在此读取。请在 GitHub 上打开它。"
+fileEmpty: "空文件"
+fileEmptyNote: "这个文件没有内容。"
+fileTooBig: "太大，无法在此读取"
+fileTooBigNote: "超过 1 MB 的文件，GitHub 只送来它的信息。请在 GitHub 上打开它。"
+fileLines:
+  message: "{count, plural, other {# 行}}"
+  description: 一个文件有多少行。
+  placeholders:
+    count: { type: int }
+fileLastLines:
+  message: "共 {total} 行，显示最后 {shown} 行"
+  description: 很长的日志显示什么。
+  placeholders:
+    shown: { type: int }
+    total: { type: int }
+openOnGitHub: "在 GitHub 上打开"
+closeFile: "关闭文件"
+noDescription: "没有描述"
+descriptionLabel: "描述"
+facts: "信息"
+
+# 列表栏及其筛选。
+
+filterPullRequests: "按标题筛选"
+filterIssues: "按标题筛选"
+filterNotifications: "筛选通知"
+filterStars: "筛选星标"
+searchRepositories: "搜索仓库"
+search: "搜索"
+returnToSearch: "回车即搜索"
+pullState: "状态"
+stateOpen: "打开"
+stateClosed: "关闭"
+scopeReview: "等待我评审"
+scopeInvolved: "与我相关"
+scopeMine: "指派给我"
+scopeCreated: "我创建的"
+scopeAll: "所有人"
+inboxAll: "全部"
+inboxUnread: "未读"
+markRead: "已读"
+markAllRead: "全部标为已读"
+starAll: "全部分组"
+starUngrouped: "未分组"
+resizeList: "调整列表宽度"
+
+# 列表中的行。
+
+stateDraft: "草稿"
+stateMerged: "已合并"
+stateFailed: "失败"
+statePassed: "通过"
+stateRunning: "运行中"
+stateQueued: "排队中"
+stateSkipped: "已跳过"
+stateCancelled: "已取消"
+stateNeutral: "中性"
+repoPrivate: "私有"
+repoFork: "复刻"
+repoArchived: "已归档"
+reasonAssign: "已指派"
+reasonAuthor: "由你发起"
+reasonComment: "评论"
+reasonManual: "已订阅"
+reasonMention: "提到了你"
+reasonReviewRequested: "请求你评审"
+reasonSecurityAlert: "安全警告"
+reasonStateChange: "状态变动"
+reasonSubscribed: "正在关注"
+reasonTeamMention: "提到了团队"
+reasonCiActivity: "检查失败"
+reasonOther: "更新"
+
+# 拉取请求、议题、运行与仓库。
+
+pullRequest: "拉取请求"
+filesChanged: "改动的文件"
+patch: "补丁"
+noPatch: "没有补丁"
+noPatchNote: "GitHub 没有为这个拉取请求返回补丁。"
+noFiles: "没有文件改动"
+noFilesNote: "API 没有报告这个拉取请求的文件。"
+diffsInPlace: "就地查看差异"
+readyToMerge: "可以合并"
+noCleanMerge: "无法干净合并"
+startedBy:
+  message: "{when}开始"
+  description: 工作流运行开始的时间。
+  placeholders:
+    when: { type: String }
+openedAgo:
+  message: "{when}创建"
+  description: 拉取请求或议题是多久以前创建的。
+  placeholders:
+    when: { type: String }
+jobs: "作业"
+showLog: "显示日志"
+hideLog: "隐藏日志"
+noJobYet: "还没有作业"
+noJobNote: "这次运行没有报告作业，或者尚未开始。"
+readme: "README"
+noReadme: "没有 README"
+noReadmeNote: "仓库没有可供 GitHub 读取的 README，或者它不是 Markdown。"
+code: "代码"
+dirUp: "上级"
+dirRoot: "仓库根目录"
+dirOpen:
+  message: "打开 {path}"
+  description: 读屏软件读面包屑中一个文件夹时所说的话。
+  placeholders:
+    path: { type: String }
+versionBranch: "默认分支"
+versionLatest: "最新发布"
+versionBack:
+  message: "回到 {branch}"
+  description: 让代码页回到默认分支的按钮。
+  placeholders:
+    branch: { type: String }
+emptyFolderHint: "这个文件夹是空的，或者令牌无权读取它。"
+emptyNoFileMatches:
+  message: "这个文件夹中没有文件匹配 {query}。"
+  description: 文件夹的筛选没有匹配项时显示什么。
+  placeholders:
+    query: { type: String }
+submoduleIs:
+  message: "{name} 是一个子模块"
+  description: 在文件夹中选中子模块时显示的提示。
+  placeholders:
+    name: { type: String }
+submoduleNote: "它的代码在另一个仓库里。"
+statStars: "星标"
+statForks: "复刻"
+statIssues: "打开的议题"
+statWatch: "关注"
+languages: "语言"
+groupsLabel: "分组"
+pin: "固定"
+unpin: "取消固定"
+pinnedNames:
+  message: "已固定 {repo}"
+  description: 固定一个仓库后显示的提示。
+  placeholders:
+    repo: { type: String }
+pinnedNote: "它会显示在侧栏中。"
+unpinnedNames:
+  message: "已取消固定 {repo}"
+  description: 取消固定一个仓库后显示的提示。
+  placeholders:
+    repo: { type: String }
+repoStar: "加星"
+repoStarred: "已加星"
+repoMine: "我的"
+starFailed: "GitHub 未改动星标"
+treeFailed: "GitHub 未能打开文件夹"
+fileListHide: "收起文件列表"
+fileListShow: "展开文件列表"
+starredNames:
+  message: "已加星 {repo}"
+  description: 给一个仓库加星后显示的提示。
+  placeholders:
+    repo: { type: String }
+unstarredNames:
+  message: "已取消星标 {repo}"
+  description: 取消一个仓库的星标后显示的提示。
+  placeholders:
+    repo: { type: String }
+openButton: "在 GitHub 上打开"
+copyLink: "复制链接"
+linkCopied: "链接已复制"
+refreshed: "已刷新"
+refreshedNote: "GitHub 上的最新内容正在路上。"
+nothingOpened: "没有可打开的"
+openRepoLink:
+  message: "打开 {repo}"
+  description: 读屏软件读详情面板中仓库名时所说的话。
+  placeholders:
+    repo: { type: String }
+
+# 页面无内容可显示时。
+
+emptyNoPull: "未选择拉取请求"
+emptyNoPullHint: "选择一个，阅读它的描述、逐个查看文件，并读懂 GitHub 为它生成的补丁。"
+emptyNoIssue: "未选择议题"
+emptyNoIssueHint: "选择一个，阅读它的描述、标签与数字。"
+emptyNoRun: "未选择运行"
+emptyNoRunHint: "选择一次运行，查看它的作业、每一步的结果以及日志说了什么。"
+emptyNoNotice: "未打开任何通知"
+emptyNoNoticeHint: "选择一条通知，阅读它的讨论、标为已读，或在 GitHub 上打开它。"
+emptyPickRepo: "选择仓库"
+emptyPickRepoHint: "选择一个，查看它的工作流运行、作业与日志。"
+emptyReview: "没有待评审"
+emptyReviewHint: "GitHub 没有发给你的评审请求。"
+emptyAssigned: "没有指派"
+emptyAssignedHint: "没有指派给你的打开议题。"
+emptyPulls: "这里没有拉取请求"
+emptyPullsHint: "这个状态与范围内没有匹配项。换一个标签，或者扩大搜索范围。"
+emptyIssues: "这里没有议题"
+emptyIssuesHint: "这个状态与范围内没有匹配项。换一个标签，或者扩大搜索范围。"
+emptyInbox: "收件箱已清空"
+emptyInboxHint: "所有通知都已读。切换到「全部」可以看到来过又过去的。"
+emptyInboxNone: "GitHub 没有发给这个账户任何通知。"
+emptyStars: "还没有星标"
+emptyStarsHint: "给仓库加星，它就会列在这里。"
+emptyStarsGroups: "还没有星标"
+emptyStarsGroupsHint: "给仓库加星，它就会按你的分组列在这里。"
+emptyRuns: "还没有运行"
+emptyRunsHint: "这个仓库的工作流尚未运行，或者令牌无权读取 Actions。"
+emptyRepos: "这里没有仓库"
+emptyReposHint: "令牌可能无权读取该账户的仓库，或者它没有任何仓库。"
+emptyRepoFiles: "这里还没有归档内容"
+emptyFound: "没有找到"
+emptyFoundHint: "GitHub 上没有仓库匹配这次搜索。"
+emptyMatches: "这里没有内容"
+subtitlePulse: "什么在等你，又刚刚发生了什么。"
+subtitleInbox: "收件箱，一次一条讨论"
+subtitlePulls: "不离开窗口，就能看到拉取请求的补丁、文件与检查。"
+subtitleActions: "工作流运行、它们的作业，以及每一步的日志。"
+
+# 动态页面。
+
+pulseReview: "等待你评审"
+pulseAssigned: "指派给你"
+pulseUnread: "未读"
+pulseMentions: "提及"
+pulseRecent: "最近动态"
+pulseIssues: "个打开的议题"
+pulseNotifications: "条通知"
+pulseMentionOne: "所有讨论中"
+
+# 出了什么问题。
+
+couldNotReach: "无法连接 GitHub"
+tryAgain: "重试"
+loading: "正在加载"
+refusedToken: "GitHub 拒绝了令牌"
+markReadFailed: "无法把它标为已读"
+markReadAllFailed: "无法把通知标为已读"
+noThreadBody: "这类通知没有 API 可以给出的正文。"
+threadNoText: "这条讨论本身没有文字。"
+threadNoTextNote: "通知没有正文：GitHub 只保留了它的标题。"
+
+# 欢迎界面，它要求输入令牌。
+
+welcomeTagline: "用 Go 写成、由 NSGo 绘制的 GitHub 桌面。"
+welcomeTitle: "连接 GitHub"
+welcomeTokenLabel: "个人访问令牌"
+welcomeTokenPlaceholder: "ghp_… 或 github_pat_…"
+welcomeConnect: "连接"
+welcomePasteHint: "粘贴一个个人访问令牌以连接。"
+welcomeScopeNote: "令牌需要 repo 与 notifications 范围。它以明文保存在应用数据旁的 settings.yaml 中，除了调用 API 之外不会离开这台机器。"
+welcomeCreate: "在 GitHub 上创建令牌"
+welcomeReload: "一切都会用新的令牌重新加载。"
+tokenNeeded: "需要一个令牌"
+
+# 提示条。
+
+connectedToast:
+  message: "已连接 @{login}"
+  description: 令牌可用后显示的提示。
+  placeholders:
+    login: { type: String }
+connectedToastNote: "页面一打开就会加载。"
+switchedToast:
+  message: "已切换到 @{login}"
+  description: 换用另一个账户后显示的提示。
+  placeholders:
+    login: { type: String }
+allReadToast: "所有通知已标为已读"
+
+# 星标分组对话框。
+
+groupName: "分组名称"
+groupNamePlaceholder: "例如：工具、阅读、客户"
+groupCreate: "创建分组"
+groupCancel: "取消"
+groupRemoveLabel:
+  message: "删除星标分组 {name}"
+  description: 读屏软件读删除星标分组的按钮时所说的话。
+  placeholders:
+    name: { type: String }
+
+# 设置对话框。
+
+settings: "设置"
+settingsSearch: "搜索设置"
+settingsSearchPlaceholder: "搜索设置"
+settingsResults: "结果"
+settingsEmpty: "没有设置匹配"
+settingsClose: "关闭"
+settingsSectionApplication: "应用"
+settingsSectionAbout: "关于"
+settingsAccount: "账户"
+settingsAccounts: "账户"
+settingsAccountsDescription: "每个身份一个令牌，不保存密码。"
+settingsUse: "使用"
+settingsInUse: "使用中"
+settingsRemoveAccount:
+  message: "删除账户 {login}"
+  description: 读屏软件读删除账户的按钮时所说的话。
+  placeholders:
+    login: { type: String }
+settingsAddAccount: "添加账户"
+settingsTokenPlaceholder: "粘贴一个个人访问令牌"
+settingsNoAccount: "还没有账户：粘贴一个令牌即可连接。"
+settingsAppearance: "外观"
+settingsAppearanceDescription: "跟随系统，或固定为浅色、深色。"
+settingsTheme: "主题"
+settingsSystem: "跟随系统"
+settingsLight: "浅色"
+settingsDark: "深色"
+settingsLanguage: "语言"
+settingsLanguageDescription: "应用用自己的话所说的语言。GitHub 的文本保持 GitHub 写的样子。"
+settingsLanguageSystem: "跟随系统"
+settingsSync: "同步"
+settingsFreshness: "新鲜度"
+settingsRefreshNow: "立即刷新"
+settingsRefreshDescription: "向 GitHub 重新请求应用已加载的一切。"
+settingsWorkspace: "工作区"
+settingsPins: "固定的仓库"
+settingsPinned: "已固定"
+settingsNoPins: "没有固定的仓库。在仓库页面中固定一个。"
+settingsGroups: "星标分组"
+settingsGroupsDescription: "星标页面把你加星的仓库归入这些分组。"
+settingsNewGroup: "新建星标分组"
+settingsCreate: "创建"
+settingsAboutTitle: "OhMyGitHub for NSGo"
+settingsAboutDescription: "用 Go 编写的 GitHub 桌面客户端，由 NSGo 自己的视图绘制。"
+settingsDataFolder: "数据文件夹"
+settingsDataFolderDescription: "settings.yaml 与图片缓存保存在这里。"
+settingsApi: "GitHub REST API"
+settingsApiDescription: "应用所调用的接口，以及它的文档。"
+
+languageName:
+  message: 简体中文
+  description: 这种语言用自身写出的名字，语言设置中如此列出。

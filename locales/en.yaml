@@ -1,0 +1,470 @@
+appName:
+  message: OhMyGitHub
+  description: The app's name, which its packages list it under in each language.
+
+# The sidebar, the pages and the window.
+
+navWork: "Work"
+navCode: "Code"
+navPulse: "Pulse"
+navInbox: "Inbox"
+navPulls: "Pull requests"
+navIssues: "Issues"
+navActions: "Actions"
+navRepos: "Repositories"
+navStars: "Stars"
+sidebarLabel: "Sidebar"
+sidebarWidth: "Sidebar width"
+tokenKind: "personal access token"
+tokenEmpty: "not connected"
+switchAccount:
+  message: "Switch to @{login}"
+  description: An account in the account menu.
+  placeholders:
+    login: { type: String }
+settingsButton: "Open settings"
+refreshButton: "Refresh everything"
+refresh: "Refresh"
+commandHint: "Search or jump to…"
+commandLabel: "Search pages, repositories and commands"
+commandPlaceholder: "Search or run a command"
+commandPages: "Pages"
+commandRepos: "Repositories"
+commandStarred: "Stars"
+commandActionsGroup: "Actions"
+commandGitHub: "Open GitHub in the browser"
+commandGo: "Go to {name}"
+commandNothing: "Nothing matches that"
+pinPrefix: "Pinned"
+
+# Counts and notes the header and the toolbars show.
+
+noteUnread:
+  message: "{unread} of {total} unread"
+  description: The notes an Inbox row shows, and the header beside the page's name.
+  placeholders:
+    unread: { type: int }
+    total: { type: int }
+notePullRequests:
+  message: "{count, plural, =0 {No pull requests} one {# pull request} other {# pull requests}}"
+  description: How many pull requests the page lists.
+  placeholders:
+    count: { type: int }
+noteIssues:
+  message: "{count, plural, =0 {No issues} one {# issue} other {# issues}}"
+  description: How many issues the page lists.
+  placeholders:
+    count: { type: int }
+noteRepos:
+  message: "{count, plural, =0 {No repositories} one {# repository} other {# repositories}}"
+  description: How many repositories the page lists.
+  placeholders:
+    count: { type: int }
+noteStars:
+  message: "{count, plural, =0 {Nothing starred} one {# starred} other {# starred}}"
+  description: How many repositories the Stars page lists.
+  placeholders:
+    count: { type: int }
+noteFound:
+  message: "{count} found"
+  description: How many rows a search for pull requests or issues found.
+  placeholders:
+    count: { type: int }
+noteFoundOnGitHub:
+  message: "{count} found on GitHub"
+  description: How many repositories a search of GitHub found.
+  placeholders:
+    count: { type: int }
+noteRuns:
+  message: "{count, plural, =0 {No runs} one {# run} other {# runs}}"
+  description: How many workflow runs the Actions page lists.
+  placeholders:
+    count: { type: int }
+noteComments:
+  message: "{count, plural, =0 {No comments} one {# comment} other {# comments}}"
+  description: How many comments an issue has.
+  placeholders:
+    count: { type: int }
+noteChooseRepo: "choose a repository"
+noteApiRate:
+  message: "{left} of {total} API"
+  description: What GitHub's rate limit has left, in the sidebar's foot.
+  placeholders:
+    left: { type: int }
+    total: { type: int }
+noteApiUnknown: "not asked yet"
+rateLimit: "Rate limit"
+rateLimitDescription: "What GitHub's answers last reported."
+
+# Time and counts of parts.
+
+agoJustNow: "just now"
+agoMinutes: "{count}m ago"
+agoHours: "{count}h ago"
+agoDays: "{count}d ago"
+agoMonths: "{count}mo ago"
+agoYears: "{count}y ago"
+pushed:
+  message: "pushed {when}"
+  description: When a repository last took a push.
+  placeholders:
+    when: { type: String }
+opened: "Opened"
+lastChange: "Last change"
+fileCount:
+  message: "{count, plural, =0 {No files} one {# file} other {# files}}"
+  description: How many files a pull request changes.
+  placeholders:
+    count: { type: int }
+commitCount:
+  message: "{count, plural, =0 {No commits} one {# commit} other {# commits}}"
+  description: How many commits a pull request has.
+  placeholders:
+    count: { type: int }
+commentCount:
+  message: "{count, plural, =0 {No comments} one {# comment} other {# comments}}"
+  description: How many comments a pull request has.
+  placeholders:
+    count: { type: int }
+
+# Files, sizes and lines.
+
+folder: "folder"
+submodule: "submodule"
+fileBinary: "Binary file"
+fileBinaryNote: "GitHub sends this file's bytes, not its text, so it cannot be read here. Open it on GitHub."
+fileEmpty: "Empty file"
+fileEmptyNote: "The file has no content."
+fileTooBig: "Too big to read here"
+fileTooBigNote: "GitHub sends a file over 1 MB as its details alone. Open it on GitHub to read it."
+fileLines:
+  message: "{count, plural, one {# line} other {# lines}}"
+  description: How many lines a file has.
+  placeholders:
+    count: { type: int }
+fileLastLines:
+  message: "last {shown} of {total} lines"
+  description: What a long log shows.
+  placeholders:
+    shown: { type: int }
+    total: { type: int }
+openOnGitHub: "Open on GitHub"
+closeFile: "Close the file"
+noDescription: "No description"
+descriptionLabel: "Description"
+facts: "Facts"
+
+# The list columns and their filters.
+
+filterPullRequests: "Filter by title"
+filterIssues: "Filter by title"
+filterNotifications: "Filter notifications"
+filterStars: "Filter stars"
+searchRepositories: "Search repositories"
+search: "Search"
+returnToSearch: "return to search"
+pullState: "State"
+stateOpen: "Open"
+stateClosed: "Closed"
+scopeReview: "Review requested"
+scopeInvolved: "Involved"
+scopeMine: "Assigned to me"
+scopeCreated: "Created by me"
+scopeAll: "Anyone"
+inboxAll: "All"
+inboxUnread: "Unread"
+markRead: "Read"
+markAllRead: "Mark all read"
+starAll: "All groups"
+starUngrouped: "Ungrouped"
+resizeList: "Resize the list"
+
+# The rows of the lists.
+
+stateDraft: "Draft"
+stateMerged: "Merged"
+stateFailed: "Failed"
+statePassed: "Passed"
+stateRunning: "Running"
+stateQueued: "Queued"
+stateSkipped: "Skipped"
+stateCancelled: "Cancelled"
+stateNeutral: "Neutral"
+repoPrivate: "Private"
+repoFork: "Fork"
+repoArchived: "Archived"
+reasonAssign: "Assigned"
+reasonAuthor: "You started it"
+reasonComment: "Comment"
+reasonManual: "Subscribed"
+reasonMention: "Mentioned"
+reasonReviewRequested: "Review requested"
+reasonSecurityAlert: "Security alert"
+reasonStateChange: "State changed"
+reasonSubscribed: "Watching"
+reasonTeamMention: "Team mention"
+reasonCiActivity: "Check failed"
+reasonOther: "Update"
+
+# A pull request, an issue, a run and a repository.
+
+pullRequest: "Pull request"
+filesChanged: "Files changed"
+patch: "Patch"
+noPatch: "No patch"
+noPatchNote: "GitHub returned no patch for this pull request."
+noFiles: "No file changed"
+noFilesNote: "The API reports no file for this pull request."
+diffsInPlace: "Diffs in place"
+readyToMerge: "ready to merge"
+noCleanMerge: "no clean merge"
+startedBy:
+  message: "started {when}"
+  description: When a workflow run started.
+  placeholders:
+    when: { type: String }
+openedAgo:
+  message: "opened {when}"
+  description: How long ago a pull request or an issue was opened.
+  placeholders:
+    when: { type: String }
+jobs: "Jobs"
+showLog: "Show log"
+hideLog: "Hide log"
+noJobYet: "No job yet"
+noJobNote: "The run reports no job, or it has not started."
+readme: "README"
+noReadme: "No README"
+noReadmeNote: "The repository has none GitHub reads, or its README is not Markdown."
+code: "Code"
+dirUp: "Up"
+dirRoot: "Repository root"
+dirOpen:
+  message: "Open {path}"
+  description: What screen readers call a folder in the breadcrumb.
+  placeholders:
+    path: { type: String }
+versionBranch: "default branch"
+versionLatest: "latest release"
+versionBack:
+  message: "Back to {branch}"
+  description: The button that returns the code tab to the default branch.
+  placeholders:
+    branch: { type: String }
+emptyFolderHint: "This folder is empty, or the token may not read it."
+emptyNoFileMatches:
+  message: "No file of this folder matches {query}."
+  description: What a folder shows when its filter matches nothing.
+  placeholders:
+    query: { type: String }
+submoduleIs:
+  message: "{name} is a submodule"
+  description: The toast shown when a submodule is chosen in a folder.
+  placeholders:
+    name: { type: String }
+submoduleNote: "Its code lives in another repository."
+statStars: "stars"
+statForks: "forks"
+statIssues: "open issues"
+statWatch: "watch"
+languages: "Languages"
+groupsLabel: "Groups"
+pin: "Pin"
+unpin: "Unpin"
+pinnedNames:
+  message: "Pinned {repo}"
+  description: The toast shown after a repository is pinned.
+  placeholders:
+    repo: { type: String }
+pinnedNote: "It shows in the sidebar."
+unpinnedNames:
+  message: "Unpinned {repo}"
+  description: The toast shown after a repository is unpinned.
+  placeholders:
+    repo: { type: String }
+repoStar: "Star"
+repoStarred: "Starred"
+repoMine: "Mine"
+starFailed: "GitHub would not change the star"
+treeFailed: "GitHub would not open the folder"
+fileListHide: "Hide the file list"
+fileListShow: "Show the file list"
+starredNames:
+  message: "Starred {repo}"
+  description: The toast shown after a repository is starred.
+  placeholders:
+    repo: { type: String }
+unstarredNames:
+  message: "Unstarred {repo}"
+  description: The toast shown after a repository is unstarred.
+  placeholders:
+    repo: { type: String }
+openButton: "Open on GitHub"
+copyLink: "Copy link"
+linkCopied: "Link copied"
+refreshed: "Refreshed"
+refreshedNote: "The latest from GitHub is on its way."
+nothingOpened: "Nothing opened"
+openRepoLink:
+  message: "Open {repo}"
+  description: What screen readers call a repository's name in a detail pane.
+  placeholders:
+    repo: { type: String }
+
+# The pages when they have nothing to show.
+
+emptyNoPull: "No pull request selected"
+emptyNoPullHint: "Choose one to read its description, walk its files, and read the patch GitHub made of it."
+emptyNoIssue: "No issue selected"
+emptyNoIssueHint: "Choose one to read its description, its labels and its numbers."
+emptyNoRun: "No run selected"
+emptyNoRunHint: "Choose a run to see its jobs, how each step went, and what the log said."
+emptyNoNotice: "Nothing opened"
+emptyNoNoticeHint: "Choose a notification to read its thread, mark it read, or open it on GitHub."
+emptyPickRepo: "Pick a repository"
+emptyPickRepoHint: "Choose one to see its workflow runs, their jobs and their logs."
+emptyReview: "Nothing to review"
+emptyReviewHint: "GitHub has no open review request for you."
+emptyAssigned: "Nothing assigned"
+emptyAssignedHint: "No open issue is assigned to you."
+emptyPulls: "No pull request here"
+emptyPullsHint: "Nothing matches this state and scope. Try another tab, or widen who the search covers."
+emptyIssues: "No issue here"
+emptyIssuesHint: "Nothing matches this state and scope. Try another tab, or widen who the search covers."
+emptyInbox: "Inbox zero"
+emptyInboxHint: "Every notification is read. The All tab shows what came and went."
+emptyInboxNone: "GitHub has no notification for this account."
+emptyStars: "No star yet"
+emptyStarsHint: "Star a repository and it lists here."
+emptyStarsGroups: "No star yet"
+emptyStarsGroupsHint: "Star a repository and it lists here, grouped as you like."
+emptyRuns: "No run yet"
+emptyRunsHint: "This repository's workflows have not run, or the token may not read Actions."
+emptyRepos: "No repository here"
+emptyReposHint: "The token may not read the account's repositories, or it has none."
+emptyRepoFiles: "Nothing filed here yet"
+emptyFound: "Nothing found"
+emptyFoundHint: "No repository on GitHub matches that search."
+emptyMatches: "Nothing here"
+subtitlePulse: "What is waiting on you, and what moved lately."
+subtitleInbox: "The inbox, one thread at a time"
+subtitlePulls: "A pull request's patch, its files and its checks, without leaving the window."
+subtitleActions: "Workflow runs, their jobs, and the log of each step."
+
+# The Pulse page.
+
+pulseReview: "Waiting on your review"
+pulseAssigned: "Assigned to you"
+pulseUnread: "Unread"
+pulseMentions: "Mentions"
+pulseRecent: "Recent activity"
+pulseIssues: "open issues"
+pulseNotifications: "notifications"
+pulseMentionOne: "in all threads"
+
+# What went wrong.
+
+couldNotReach: "GitHub could not be reached"
+tryAgain: "Try again"
+loading: "Loading"
+refusedToken: "GitHub refused the token"
+markReadFailed: "Could not mark it read"
+markReadAllFailed: "Could not mark notifications read"
+noThreadBody: "This kind of notification has no body the API hands out."
+threadNoText: "No description"
+threadNoTextNote: "The thread has no text of its own."
+
+# The welcome screen, which asks for a token.
+
+welcomeTagline: "A desktop for GitHub, set in Go and built on NSGo."
+welcomeTitle: "Connect GitHub"
+welcomeTokenLabel: "Personal access token"
+welcomeTokenPlaceholder: "ghp_… or github_pat_…"
+welcomeConnect: "Connect"
+welcomePasteHint: "Paste a personal access token to connect."
+welcomeScopeNote: "The token needs the repo and notifications scopes. It is kept in plain text in settings.yaml beside the app's data, and never leaves this machine but to call the API."
+welcomeCreate: "Create a token on GitHub"
+welcomeReload: "Everything reloads with the new token."
+tokenNeeded: "A token is needed"
+
+# Toasts.
+
+connectedToast:
+  message: "Connected as @{login}"
+  description: The toast shown once a token works.
+  placeholders:
+    login: { type: String }
+connectedToastNote: "The pages load as soon as you open them."
+switchedToast:
+  message: "Switched to @{login}"
+  description: The toast shown once another account is in use.
+  placeholders:
+    login: { type: String }
+allReadToast: "All notifications read"
+
+# The star group dialog.
+
+groupName: "Group name"
+groupNamePlaceholder: "e.g. Tools, Reading, Clients"
+groupCreate: "Create group"
+groupCancel: "Cancel"
+groupRemoveLabel:
+  message: "Remove star group {name}"
+  description: What screen readers call the button that deletes a star group.
+  placeholders:
+    name: { type: String }
+
+# The settings dialog.
+
+settings: "Settings"
+settingsSearch: "Search settings"
+settingsSearchPlaceholder: "Search settings"
+settingsResults: "Results"
+settingsEmpty: "No setting matches that"
+settingsClose: "Close"
+settingsSectionApplication: "Application"
+settingsSectionAbout: "About"
+settingsAccount: "Account"
+settingsAccounts: "Accounts"
+settingsAccountsDescription: "One token per identity, no password kept."
+settingsUse: "Use"
+settingsInUse: "In use"
+settingsRemoveAccount:
+  message: "Remove account {login}"
+  description: What screen readers call the button that deletes an account.
+  placeholders:
+    login: { type: String }
+settingsAddAccount: "Add account"
+settingsTokenPlaceholder: "Paste a personal access token"
+settingsNoAccount: "No account yet: paste a token to connect."
+settingsAppearance: "Appearance"
+settingsAppearanceDescription: "Follow the system, or stay light or dark."
+settingsTheme: "Theme"
+settingsSystem: "System"
+settingsLight: "Light"
+settingsDark: "Dark"
+settingsLanguage: "Language"
+settingsLanguageDescription: "The language the app says its own words in. GitHub's own text stays as GitHub wrote it."
+settingsLanguageSystem: "Follow system"
+settingsSync: "Sync"
+settingsFreshness: "Freshness"
+settingsRefreshNow: "Refresh now"
+settingsRefreshDescription: "Ask GitHub again for everything the app has loaded."
+settingsWorkspace: "Workspace"
+settingsPins: "Pinned repositories"
+settingsPinned: "Pinned"
+settingsNoPins: "No pinned repository. Pin one from a repository's page."
+settingsGroups: "Star groups"
+settingsGroupsDescription: "Groups the Stars page files what you star under."
+settingsNewGroup: "New star group"
+settingsCreate: "Create"
+settingsAboutTitle: "OhMyGitHub for NSGo"
+settingsAboutDescription: "A desktop GitHub client written in Go, drawn by NSGo's own views."
+settingsDataFolder: "Data folder"
+settingsDataFolderDescription: "settings.yaml and the image cache are kept here."
+settingsApi: "GitHub REST API"
+settingsApiDescription: "What the app calls, and its documentation."
+
+languageName:
+  message: English
+  description: This language's name in itself, as the language setting lists it.
